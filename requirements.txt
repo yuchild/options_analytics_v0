@@ -1,0 +1,6 @@
+yfinance>=0.2.65,<2
+psycopg[binary]>=3.2,<4
+pandas>=2.2,<4
+exchange-calendars>=4.8,<5
+python-dotenv>=1,<2
+pyarrow>=18
